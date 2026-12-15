@@ -1,3 +1,5 @@
+#observação: o arqivo está como .py mas ele foi feito para o colab então mude para .ipynb
+
 #========Instalar a biblioteca Ultralytics===========
 pip install ultralytics
 
