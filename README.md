@@ -266,6 +266,6 @@ Use o valor do **teste** como resultado final, pois ele vem de imagens que o mod
 - ONNX (exportação)
 
 ## Licença e créditos
-O dataset usado como referência está disponnivel para download no site Roboflow:
+O dataset usado como referência está disponnivel para download no site Roboflow: baixe o pestdet2
 
 Pest Detection Dataset (https://universe.roboflow.com/pestdet/pest-detection-yolo/dataset/2)
