@@ -4,6 +4,9 @@ Projeto de detecção de objetos que localiza e classifica **5 espécies de inse
 
 O modelo recebe uma foto e devolve, para cada inseto encontrado, uma **caixa delimitadora**, a **espécie** e a **confiança** da previsão.
 
+<img width="788" height="713" alt="image" src="https://github.com/user-attachments/assets/1eb2ab46-35e0-417f-a576-bc09bd8887a9" />
+
+
 ## Classes detectadas
 
 | # | Classe |
